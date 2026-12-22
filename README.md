@@ -99,7 +99,7 @@ $TX_XX,DD/MM/YYYY,HH:MM:SS,LAT,LONG*[CS]
 ```
 
 <p align="center">
-<img width="500" height="764" alt="Screenshot from 2025-09-17 21-53-54" src="https://github.com/user-attachments/assets/a786933e-c164-491d-9a76-c8ab44eb8e8e"/>
+<img width="800" height="500" alt="Screenshot from 2025-09-17 21-53-54" src="https://github.com/user-attachments/assets/a786933e-c164-491d-9a76-c8ab44eb8e8e"/>
 </p>
 
 ## *WORK FLOW*
