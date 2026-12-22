@@ -116,27 +116,63 @@ $TX_XX,DD/MM/YYYY,HH:MM:SS,LAT,LONG*[CS]
 
 ## *RESULTS*
 
+Range measured at maximum power. All bars use the same scale.
+
 ### 162 MHz:
-<p align="center">
-<img width="1600" height="1000" alt="fin162" src="https://github.com/user-attachments/assets/9433d3ca-148a-4d97-85b7-f7919ccb19d8"/>
-</p>
+
+| Modulation | Antenna | Range |
+| :--- | :--- | :--- |
+| **OOK** | Coiled | $\color{red}\rule{2px}{10px}$ 2 m |
+| | Extended | $\color{blue}\rule{7px}{10px}$ 10 m |
+| **2FSK** | Coiled | $\color{red}\rule{3px}{10px}$ 4 m |
+| | Extended | $\color{blue}\rule{83px}{10px}$ 120 m |
+| **2GFSK** | Coiled | $\color{red}\rule{4px}{10px}$ 6 m |
+| | Extended | $\color{blue}\rule{28px}{10px}$ 40 m |
 
 ### 433 MHz:
-<p align="center">
-<img width="1600" height="1000" alt="Figure_1" src="https://github.com/user-attachments/assets/47b7742d-3fb4-48fa-b8a2-348c0191283d"/>
-</p>
+
+| Modulation | Antenna | Range |
+| :--- | :--- | :--- |
+| **OOK** | Coiled | $\color{red}\rule{41px}{10px}$ 60 m |
+| | Extended | $\color{blue}\rule{131px}{10px}$ 190 m |
+| **2FSK** | Coiled | $\color{red}\rule{117px}{10px}$ 170 m |
+| | Extended | $\color{blue}\rule{138px}{10px}$ 200 m |
+| **2GFSK** | Coiled | $\color{red}\rule{103px}{10px}$ 150 m |
+| | Extended | $\color{blue}\rule{159px}{10px}$ 230 m |
 
 ### 868 MHz:
-<p align="center">
-<img width="1600" height="1000" alt="fin868" src="https://github.com/user-attachments/assets/36c6332c-4638-49e4-9834-1acca6eec348"/>
-</p>
 
+| Modulation | Antenna | Range |
+| :--- | :--- | :--- |
+| **OOK** | Coiled | $\color{red}\rule{97px}{10px}$ 140 m |
+| | Extended | $\color{blue}\rule{200px}{10px}$ 290 m |
+| **2FSK** | Coiled | $\color{red}\rule{117px}{10px}$ 170 m |
+| | Extended | $\color{blue}\rule{186px}{10px}$ 270 m |
+| **2GFSK** | Coiled | $\color{red}\rule{103px}{10px}$ 150 m |
+| | Extended | $\color{blue}\rule{186px}{10px}$ 270 m |
 
 ### **OVERALL COMBINED RESULT:**
 
-<p align="center">
-<img width="1600" height="1000" alt="ovr" src="https://github.com/user-attachments/assets/7813f49a-2e01-4124-a6d1-4c4560e984bd" />
-</p>
+| Modulation | Setup | Range |
+| :--- | :--- | :--- |
+| **OOK** | 162 MHz Coiled | $\color{blue}\rule{2px}{10px}$ 2 m |
+|  | 162 MHz Extended | $\color{orange}\rule{7px}{10px}$ 10 m |
+|  | 433 MHz Coiled | $\color{green}\rule{41px}{10px}$ 60 m |
+|  | 433 MHz Extended | $\color{red}\rule{131px}{10px}$ 190 m |
+|  | 868 MHz Coiled | $\color{purple}\rule{97px}{10px}$ 140 m |
+|  | 868 MHz Extended | $\color{brown}\rule{200px}{10px}$ 290 m |
+| **2FSK** | 162 MHz Coiled | $\color{blue}\rule{3px}{10px}$ 4 m |
+|  | 162 MHz Extended | $\color{orange}\rule{83px}{10px}$ 120 m |
+|  | 433 MHz Coiled | $\color{green}\rule{117px}{10px}$ 170 m |
+|  | 433 MHz Extended | $\color{red}\rule{138px}{10px}$ 200 m |
+|  | 868 MHz Coiled | $\color{purple}\rule{117px}{10px}$ 170 m |
+|  | 868 MHz Extended | $\color{brown}\rule{186px}{10px}$ 270 m |
+| **2GFSK** | 162 MHz Coiled | $\color{blue}\rule{4px}{10px}$ 6 m |
+|  | 162 MHz Extended | $\color{orange}\rule{28px}{10px}$ 40 m |
+|  | 433 MHz Coiled | $\color{green}\rule{103px}{10px}$ 150 m |
+|  | 433 MHz Extended | $\color{red}\rule{159px}{10px}$ 230 m |
+|  | 868 MHz Coiled | $\color{purple}\rule{103px}{10px}$ 150 m |
+|  | 868 MHz Extended | $\color{brown}\rule{186px}{10px}$ 270 m |
 
 ## *REFERENCES*
 [Arduino Nano ESP32-S3 Data sheet](https://docs.arduino.cc/resources/datasheets/ABX00083-datasheet.pdf)
