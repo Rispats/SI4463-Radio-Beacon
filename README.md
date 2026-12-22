@@ -153,26 +153,9 @@ Range measured at maximum power. All bars use the same scale.
 
 ### **OVERALL COMBINED RESULT:**
 
-| Modulation | Setup | Range |
-| :--- | :--- | :--- |
-| **OOK** | 162 MHz Coiled | $\color{blue}\rule{2px}{10px}$ 2 m |
-|  | 162 MHz Extended | $\color{orange}\rule{7px}{10px}$ 10 m |
-|  | 433 MHz Coiled | $\color{green}\rule{41px}{10px}$ 60 m |
-|  | 433 MHz Extended | $\color{red}\rule{131px}{10px}$ 190 m |
-|  | 868 MHz Coiled | $\color{purple}\rule{97px}{10px}$ 140 m |
-|  | 868 MHz Extended | $\color{brown}\rule{200px}{10px}$ 290 m |
-| **2FSK** | 162 MHz Coiled | $\color{blue}\rule{3px}{10px}$ 4 m |
-|  | 162 MHz Extended | $\color{orange}\rule{83px}{10px}$ 120 m |
-|  | 433 MHz Coiled | $\color{green}\rule{117px}{10px}$ 170 m |
-|  | 433 MHz Extended | $\color{red}\rule{138px}{10px}$ 200 m |
-|  | 868 MHz Coiled | $\color{purple}\rule{117px}{10px}$ 170 m |
-|  | 868 MHz Extended | $\color{brown}\rule{186px}{10px}$ 270 m |
-| **2GFSK** | 162 MHz Coiled | $\color{blue}\rule{4px}{10px}$ 6 m |
-|  | 162 MHz Extended | $\color{orange}\rule{28px}{10px}$ 40 m |
-|  | 433 MHz Coiled | $\color{green}\rule{103px}{10px}$ 150 m |
-|  | 433 MHz Extended | $\color{red}\rule{159px}{10px}$ 230 m |
-|  | 868 MHz Coiled | $\color{purple}\rule{103px}{10px}$ 150 m |
-|  | 868 MHz Extended | $\color{brown}\rule{186px}{10px}$ 270 m |
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/29e7f812-8bfc-44fd-866c-ac30055f7fb3" alt="Range comparison at 162, 433 and 868 MHz for OOK, 2FSK and 2GFSK with coiled and extended antennas" width="900">
+</p>
 
 ## *REFERENCES*
 [Arduino Nano ESP32-S3 Data sheet](https://docs.arduino.cc/resources/datasheets/ABX00083-datasheet.pdf)
