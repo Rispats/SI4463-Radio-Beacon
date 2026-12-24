@@ -153,7 +153,7 @@ void loop() {
           receivedChecksum[0] = payloadStr[bracketStart + 1];
           receivedChecksum[1] = payloadStr[bracketStart + 2];
           receivedChecksum[2] = '\0';
-        } 
+
           // Verify checksum by computing on content WITHOUT $ and * (for checksum calculation)
           memcpy(contentForChecksum, &payloadStr[1], stopPos - 1);
           contentForChecksum[stopPos - 1] = '\0';
@@ -169,6 +169,7 @@ void loop() {
           
          
           if (isValid==1) Serial.println(fullMessage);
+        }        
         } 
         }
       } 
