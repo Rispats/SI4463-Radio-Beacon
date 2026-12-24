@@ -149,11 +149,11 @@ void loop() {
         }
         
         if (bracketStart > 0 &&  bracketEnd > bracketStart && (bracketEnd-bracketStart) == 3) 
-          // Extract received checksum
+        {// Extract received checksum
           receivedChecksum[0] = payloadStr[bracketStart + 1];
           receivedChecksum[1] = payloadStr[bracketStart + 2];
           receivedChecksum[2] = '\0';
-          
+        } 
           // Verify checksum by computing on content WITHOUT $ and * (for checksum calculation)
           memcpy(contentForChecksum, &payloadStr[1], stopPos - 1);
           contentForChecksum[stopPos - 1] = '\0';
